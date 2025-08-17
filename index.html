@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>LoL Çağırma Sitesi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #1a1a1a;
+      color: white;
+      margin-top: 50px;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 15px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    #evetBtn {
+      background-color: #4CAF50;
+      color: white;
+    }
+
+    #hayirBtn {
+      background-color: #f44336;
+      color: white;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    #sonuc {
+      margin-top: 40px;
+    }
+
+    #sonuc img {
+      max-width: 300px;
+      margin-bottom: 15px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.6);
+    }
+  </style>
+</head>
+<body>
+  <h1>Kanka LoL'e Geliyor musun?</h1>
+  <button id="evetBtn">Evet</button>
+  <button id="hayirBtn">Hayır</button>
+
+  <div id="sonuc"></div>
+
+  <script>
+    const evetBtn = document.getElementById("evetBtn");
+    const hayirBtn = document.getElementById("hayirBtn");
+    const sonuc = document.getElementById("sonuc");
+
+    evetBtn.addEventListener("click", () => {
+      sonuc.innerHTML = `
+        <img src="chibi.png" alt="Chibi Yasuo">
+        <p>Bekliyorummm 😎</p>
+      `;
+    });
+
+    hayirBtn.addEventListener("click", () => {
+      sonuc.innerHTML = `
+        <img src="yağ.png" alt="Yağ Pompası">
+        <p>Deligi yağlama zamanı gelmiş, fazla gıcırdıyo 🤣</p>
+      `;
+    });
+  </script>
+</body>
+</html>
